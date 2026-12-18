@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>عبده الجزار | الطعم الأصلي</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.cdnfonts.com">
+<link href="https://fonts.cdnfonts.com/css/dubai" rel="stylesheet">
 <style>
 :root{--r:#d81f26;--rd:#a3151b;--bg:#f8f1e9;--ink:#3d2420;--mut:#9a756b;--card:#fff;--line:rgba(216,31,38,.15)}
 html[data-theme=dark]{--bg:#17110f;--ink:#f4e9e3;--mut:#bfa199;--card:#261c19;--line:rgba(255,120,120,.22);color-scheme:dark}
@@ -13,7 +13,7 @@ html[data-theme=dark] figure{box-shadow:0 6px 18px rgba(0,0,0,.5)}
 html[data-theme=dark] .btn.lt{box-shadow:0 0 0 2px var(--r),0 5px 0 #6e0d12}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Cairo,Tahoma,sans-serif;color:var(--ink);background:var(--bg) none;background-blend-mode:multiply;min-height:100vh}
+body{font-family:Dubai,"Dubai",Tahoma,sans-serif;color:var(--ink);background:var(--bg) none;background-blend-mode:multiply;min-height:100vh}
 .wrap{max-width:520px;margin:0 auto;padding:0 18px 40px}
 .top{background:var(--r);height:120px;position:relative;margin:0 -18px}
 .top::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:16px;background:var(--r);
@@ -51,11 +51,34 @@ footer{text-align:center;color:var(--mut);font-size:13px;margin-top:20px;font-we
 .sbtn:active{transform:translateY(3px)}
 .fb{background:#1877f2;box-shadow:0 5px 0 #0f56b3}
 .ig{background:linear-gradient(45deg,#f9a825,#e1306c 45%,#833ab4);box-shadow:0 5px 0 #8e2a6b}
+
+/*XMAS*/
+:root{--gold:#c9a45c;--pine:#123b2c}
+.top{background:linear-gradient(180deg,#a5141b 0%,#d81f26 100%)}
+.top::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+ background-image:radial-gradient(circle,rgba(255,255,255,.45) 1px,transparent 1.3px);background-size:26px 26px}
+.logo-wrap{position:relative;width:170px;margin:-70px auto 0;z-index:2}
+.logo-wrap .logo{margin:0}
+.hat{position:absolute;z-index:3;width:78px;top:-34px;right:48px;transform:rotate(10deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.2))}
+.xm{margin:18px 0 6px;border-radius:16px;padding:16px 18px 15px;text-align:center;background:var(--pine);color:#fff;position:relative;
+ box-shadow:inset 0 0 0 1px rgba(201,164,92,.55),0 8px 20px rgba(18,59,44,.18)}
+.xm .ey{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px}
+.xm .ey i{display:block;width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.xm .ey i:last-child{background:linear-gradient(270deg,transparent,var(--gold))}
+.xm h4{font-size:23px;font-weight:900;margin:4px 0 2px;color:#fff}
+.xm p{font-size:14px;font-weight:600;color:rgba(255,255,255,.82)}
+.xm svg{position:absolute;width:54px;height:54px;opacity:.16;color:var(--gold)}
+.xm .s1{top:8px;right:10px}.xm .s2{bottom:6px;left:10px;transform:rotate(30deg)}
+.season{display:block;font-size:13px;font-weight:800;color:var(--gold);letter-spacing:.5px;margin-bottom:4px}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:50}
+html[data-theme=dark] .xm{background:#0d2c21}
+/*/XMAS*/
 </style><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script></head><body><div class="wrap">
 <div class="top"><button class="tg" id="tg" aria-label="الوضع الليلي / النهاري">🌙</button></div>
-<img class="logo" src="https://lh3.googleusercontent.com/d/1nvMq6GiiQWdN5hT2s52QAQl2Uh7vAM1_=w600" alt="عبده الجزار">
+<div class="logo-wrap"><img class="logo" src="https://lh3.googleusercontent.com/d/1nvMq6GiiQWdN5hT2s52QAQl2Uh7vAM1_=w600" alt="عبده الجزار"><svg class="hat" viewBox="0 0 100 80" aria-hidden="true"><path d="M12 60 C22 30 46 9 72 10 C84 11 92 22 90 34 C80 27 70 30 66 40 C61 51 62 58 63 62 Z" fill="#d81f26"/><path d="M12 60 C22 30 46 9 72 10 C60 18 49 34 41 59 Z" fill="#b3121a"/><rect x="6" y="56" width="64" height="15" rx="7.5" fill="#fff"/><circle cx="90" cy="36" r="8.5" fill="#fff"/></svg></div>
 <h1>مطعم وكبابجي عبده الجزار</h1>
 <p class="sub">الطعم الأصلي · مشويات · جريل · طواجن · محاشي</p>
+<div class="xm"><svg class="s1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg><svg class="s2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg><div class="ey"><i></i>SEASON'S GREETINGS<i></i></div><h4>كل سنة وانتم طيبين</h4><p>عبده الجزار بيتمنالكم أعياد سعيدة وسنة جديدة 2027</p></div>
 <div class="btns">
  <a class="btn" href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 3v5h5M8 13h8M8 17h5"/></svg><div>تصفح المنيو<small>كل الأصناف والأسعار</small></div><span class="ar">‹</span></a>
  <a class="btn lt" href="https://drive.google.com/file/d/1o7gl2aui2t_QhhFaVqMYiq-dv6_99Few/view?usp=drivesdk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><div>المنيو PDF<small>افتحه أو نزّله على موبايلك</small></div><span class="ar">‹</span></a>
@@ -71,10 +94,12 @@ footer{text-align:center;color:var(--mut);font-size:13px;margin-top:20px;font-we
 <div class="sec" id="menu"><span></span><h2>المنيو</h2><span></span></div>
 <div class="chips"><a href="#p0" class="chip" onclick="go(0);return false">المشويات</a><a href="#p1" class="chip" onclick="go(1);return false">المشكلات والذبائح</a><a href="#p2" class="chip" onclick="go(2);return false">الجريل والطيور</a><a href="#p3" class="chip" onclick="go(3);return false">الشوربة والطواجن</a><a href="#p4" class="chip" onclick="go(4);return false">المكرونات والمحاشي والأرز</a></div>
 <div id="gal"><figure><img loading="lazy" src="https://lh3.googleusercontent.com/d/1DV7tdJGMfaCoaEtbZon1muZZ6cF6Bash=w1200" alt="المشويات"></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/d/1JKAu6f5UUmPtuxSbLDEH3OLDQozQX5Qg=w1200" alt="المشكلات والذبائح"></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/d/1zjZaPwQLl-EJ-foYC_ZpvPkLm0QFnmQi=w1200" alt="الجريل والطيور"></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/d/1L0hcLfZmYSeBOsvsJ7d90Px1n6pQetmy=w1200" alt="الشوربة والطواجن"></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/d/12yBBKji-_Og9ALyd1zk0WTf8PTznJHAi=w1200" alt="المكرونات والمحاشي والأرز"></figure></div>
-<footer>عبده الجزار · الطعم الأصلي</footer>
+<footer><span class="season">Merry Christmas · Happy New Year 2027</span>عبده الجزار · الطعم الأصلي</footer>
 </div>
 <script>
 document.querySelectorAll('#gal figure').forEach((f,i)=>f.id='p'+i);
 function go(i){var e=document.getElementById('p'+i);if(e)e.scrollIntoView({behavior:'smooth',block:'start'});}
 (function(){var b=document.getElementById("tg"),d=document.documentElement;function s(){b.textContent=d.dataset.theme==="dark"?"☀️":"🌙";}s();b.onclick=function(){d.dataset.theme=d.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",d.dataset.theme);}catch(e){}s();};})();
-</script></body></html>
+</script><canvas id="snow"></canvas>
+<script>/*XMAS snow*/(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var c=document.getElementById('snow'),x=c.getContext('2d'),W,H,f=[],D=Math.min(devicePixelRatio||1,2);function rs(){W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;c.style.width=W+'px';c.style.height=H+'px';x.setTransform(D,0,0,D,0,0)}rs();addEventListener('resize',rs);for(var i=0;i<38;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*1.8,s:.25+Math.random()*.6,d:Math.random()*6,a:.35+Math.random()*.45});function t(){x.clearRect(0,0,W,H);for(var i=0;i<f.length;i++){var p=f[i];p.y+=p.s;p.d+=.008;p.x+=Math.sin(p.d)*.25;if(p.y>H+4){p.y=-4;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fillStyle='rgba(255,255,255,'+p.a+')';x.fill();x.strokeStyle='rgba(150,150,160,'+(p.a*.35)+')';x.lineWidth=.5;x.stroke()}requestAnimationFrame(t)}t()})();</script>
+</body></html>
